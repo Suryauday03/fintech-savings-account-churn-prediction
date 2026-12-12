@@ -1,0 +1,23 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+mysql-init.txt
+.streamlit/secrets.toml
+
+# Dataset and customer-level reports
+data/raw/
+data/processed/
+outputs/
+*.csv
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
